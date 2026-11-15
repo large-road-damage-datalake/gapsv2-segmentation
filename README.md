@@ -5,10 +5,10 @@
 GAPSv2 is a task-specific segmentation package derived from GAPs v2 with pixel-level labels.
 
 - Task: segmentation
-- Images: 2410
-- Annotations: 12107
-- Classes in local package stats: 6 (applied_patch, crack, inlaid_patch, open_joint, pothole, street_inventory)
-- Annotation format: grayscale PNG masks (class-coded)
+- Images: 2468 (2,410 with ground-truth masks; 58 held-out test images without public masks)
+- Annotations: 12107 across 2,273 images with foreground regions (plus 137 intact-road background masks)
+- Classes: 6 (applied_patch, crack, inlaid_patch, open_joint, pothole, street_inventory)
+- Annotation format: grayscale PNG masks (class-coded: 0=void, 1=intact road, 2=applied patch, 3=pothole, 4=inlaid patch, 5=open joint, 6=crack, 7=street inventory)
 
 ## Source Dataset
 

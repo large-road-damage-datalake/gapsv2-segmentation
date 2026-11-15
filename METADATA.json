@@ -42,7 +42,7 @@
     "resolution_details": [
       {
         "resolution": "1920x1080",
-        "count": 2410
+        "count": 2468
       }
     ],
     "resolution_by_country": [
@@ -54,7 +54,7 @@
         "resolution_details": [
           {
             "resolution": "1920x1080",
-            "count": 2410
+            "count": 2468
           }
         ]
       }
@@ -279,13 +279,13 @@
     "unresolved_labels": []
   },
   "statistics": {
-    "n_images": 2410,
+    "n_images": 2468,
     "n_annotations": 12107,
     "n_images_with_annotations": 2273,
-    "average_annotations_per_image": 5.023651452282158,
-    "dataset_size": "1.60 GB",
-    "dataset_size_bytes": 1719996471,
-    "dataset_file_count": 4820,
+    "average_annotations_per_image": 4.905591572123177,
+    "dataset_size": "1.64 GB",
+    "dataset_size_bytes": 1758654943,
+    "dataset_file_count": 4878,
     "image_format": "png_masks",
     "class_distribution": {
       "crack": 8398,
@@ -297,29 +297,34 @@
     },
     "split": {
       "data": {
-        "n_images": 2410,
+        "n_images": 2468,
         "percentage": 1.0,
         "n_images_with_annotations": 2273,
-        "annotation_coverage": 0.9432,
-        "dataset_size": "1.60 GB",
-        "dataset_size_bytes": 1719996471,
-        "dataset_file_count": 4820
+        "annotation_coverage": 0.921,
+        "dataset_size": "1.64 GB",
+        "dataset_size_bytes": 1758654943,
+        "dataset_file_count": 4878,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 2468,
+    "integrity": {
+      "images_without_annotation_file": 58
     }
   },
   "geographic_coverage": {
     "countries": [
       {
         "name": "Germany",
-        "image_count": 2410,
+        "image_count": 2468,
         "annotated_image_count": 2273,
-        "annotation_coverage": 0.9432
+        "annotation_coverage": 0.921
       }
     ],
     "temporal_scope": "GAPs v2 release available by 2019"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks provided by the official GAPs v2 segmentation release",
+    "annotation_quality": "Pixel-level multi-class masks provided by the official GAPs v2 segmentation release across 2,410 images (2,273 with foreground distress/street-inventory regions and 137 intact-road background masks), plus 58 held-out test images without public masks",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published benchmark dataset",
     "data_acquisition_notes": "Source website describes BASt-certified road monitoring workflow and mobile mapping acquisition process."
@@ -327,27 +332,27 @@
   "authors": [
     {
       "name": "Ronny Stricker",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Markus Eisenbach",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Maximilian Sesselmann",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "LEHMANN + PARTNER GmbH, Erfurt, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Klaus Debes",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Horst-Michael Gross",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     }
   ],
@@ -361,7 +366,7 @@
     "request_email": "mailto:nikr-datasets-request@tu-ilmenau.de"
   },
   "citation": {
-    "bibtex": "@inproceedings{eisenbach2019improving,\n  title = {Improving Visual Road Condition Assessment by Extensive Experiments on the Extended GAPs Dataset},\n  author = {Stricker, Ronny and Eisenbach, Markus and and Sesselmann, Maximilian and Debes, Klaus and Gross, Horst-Michael},\n  booktitle = {International Joint Conference on Neural Networks (IJCNN)},\n  pages = {2039--2047},\n  year = {2019},\n  doi = {10.1109/IJCNN.2019.8852257},\n  url = {https://ieeexplore.ieee.org/document/8852257}\n}"
+    "bibtex": "@inproceedings{stricker2019improving,\n  title = {Improving Visual Road Condition Assessment by Extensive Experiments on the Extended GAPs Dataset},\n  author = {Stricker, Ronny and Eisenbach, Markus and Sesselmann, Maximilian and Debes, Klaus and Gross, Horst-Michael},\n  booktitle = {2019 International Joint Conference on Neural Networks (IJCNN)},\n  pages = {1--8},\n  year = {2019},\n  doi = {10.1109/IJCNN.2019.8852257},\n  url = {https://ieeexplore.ieee.org/document/8852257}\n}"
   },
   "tags": [
     "segmentation",
