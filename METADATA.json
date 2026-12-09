@@ -120,31 +120,6 @@
     "version": "road_damage_v2",
     "classes": [
       {
-        "canonical_name": "class.negative",
-        "display_name": "Negative",
-        "damage_family": "non_damage",
-        "damage_subtype": "negative",
-        "role": "negative",
-        "semantic_role": "absence",
-        "training_role": "negative",
-        "status": "stable",
-        "is_damage_target": false,
-        "aliases": [
-          "void",
-          "intact_road",
-          "normal",
-          "background"
-        ],
-        "source_labels": [
-          "void",
-          "intact_road"
-        ],
-        "taxonomy_source": "codebook",
-        "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
-        "mapping_confidence": "high"
-      },
-      {
         "canonical_name": "context.street_inventory",
         "display_name": "Street Inventory",
         "damage_family": "context_non_damage",
@@ -162,7 +137,7 @@
         ],
         "taxonomy_source": "codebook_specialized",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -184,14 +159,14 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "joint.open",
-        "display_name": "Open",
+        "display_name": "Open Joint",
         "damage_family": "joint_distress",
-        "damage_subtype": "open",
+        "damage_subtype": "open_joint",
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
@@ -205,12 +180,12 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "patch.applied",
-        "display_name": "Applied",
+        "display_name": "Applied Patch",
         "damage_family": "patch_repair",
         "damage_subtype": "applied",
         "role": "repair",
@@ -226,12 +201,12 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "patch.inlaid",
-        "display_name": "Inlaid",
+        "display_name": "Inlaid Patch",
         "damage_family": "patch_repair",
         "damage_subtype": "inlaid",
         "role": "repair",
@@ -247,7 +222,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -268,7 +243,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
