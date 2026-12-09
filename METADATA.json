@@ -17,13 +17,14 @@
     ],
     "damage_types": [
       "crack",
+      "joint_distress",
       "pothole"
     ],
     "task_classification": {
       "primary_task": "segmentation",
       "task_subtype": "semantic_segmentation"
     },
-    "label_taxonomy_version": "road_damage_v2.1",
+    "label_taxonomy_version": "road_damage_v2.2",
     "segmentation_type": "semantic_segmentation",
     "task_subtype": "semantic_segmentation",
     "family_name": "GAPs",
@@ -71,7 +72,10 @@
           "description": "GAPSv2 class: applied_patch",
           "color": "#294F71",
           "canonical_name": "patch.applied",
-          "instances": 331
+          "instances": 331,
+          "source_values": [
+            2
+          ]
         },
         {
           "id": 2,
@@ -79,7 +83,10 @@
           "description": "GAPSv2 class: crack",
           "color": "#529EE2",
           "canonical_name": "crack",
-          "instances": 8398
+          "instances": 8398,
+          "source_values": [
+            6
+          ]
         },
         {
           "id": 3,
@@ -87,7 +94,10 @@
           "description": "GAPSv2 class: inlaid_patch",
           "color": "#7BED54",
           "canonical_name": "patch.inlaid",
-          "instances": 345
+          "instances": 345,
+          "source_values": [
+            4
+          ]
         },
         {
           "id": 4,
@@ -95,7 +105,10 @@
           "description": "GAPSv2 class: open_joint",
           "color": "#A43DC5",
           "canonical_name": "joint.open",
-          "instances": 271
+          "instances": 271,
+          "source_values": [
+            5
+          ]
         },
         {
           "id": 5,
@@ -103,7 +116,10 @@
           "description": "GAPSv2 class: pothole",
           "color": "#CD8C37",
           "canonical_name": "pothole",
-          "instances": 442
+          "instances": 442,
+          "source_values": [
+            3
+          ]
         },
         {
           "id": 6,
@@ -111,13 +127,33 @@
           "description": "GAPSv2 class: street_inventory",
           "color": "#F6DBA8",
           "canonical_name": "context.street_inventory",
-          "instances": 2320
+          "instances": 2320,
+          "source_values": [
+            7
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "mask_pixel_value",
+        "read_as": "grayscale_8bit",
+        "non_class_values": [
+          {
+            "value": 0,
+            "name": "void",
+            "canonical_name": "class.ignore"
+          },
+          {
+            "value": 1,
+            "name": "intact_road",
+            "canonical_name": "background"
+          }
+        ],
+        "note": "Each class pixel value is listed in its source_values; void marks unannotated pixels and intact_road marks intact road."
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "context.street_inventory",
@@ -130,14 +166,14 @@
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
-          "street_inventory"
+          "Street Inventory"
         ],
         "source_labels": [
           "street_inventory"
         ],
-        "taxonomy_source": "codebook_specialized",
+        "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Street furniture and installations, when the source does not separate their types."
       },
@@ -152,39 +188,38 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "crack",
-          "cracked"
+          "Crack"
         ],
         "source_labels": [
           "crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "joint.open",
         "display_name": "Open Joint",
-        "damage_family": "pavement_joint",
+        "damage_family": "joint_distress",
         "damage_subtype": "open_joint",
-        "role": "context",
-        "semantic_role": "road_feature",
-        "training_role": "context",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
         "status": "provisional",
-        "is_damage_target": false,
+        "is_damage_target": true,
         "aliases": [
-          "open_joint"
+          "Open Joint"
         ],
         "source_labels": [
           "open_joint"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Joint whose filler is missing or deteriorated, leaving a visible gap."
+        "description": "Joint whose sealant or filler is missing or deteriorated, leaving an open gap that lets water in. A joint distress, unlike an intact joint."
       },
       {
         "canonical_name": "patch.applied",
@@ -197,14 +232,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "applied_patch"
+          "Applied Patch"
         ],
         "source_labels": [
           "applied_patch"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Patch laid on top of the existing surface, usually raised with visible edges."
       },
@@ -219,14 +254,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "inlaid_patch"
+          "Inlaid Patch"
         ],
         "source_labels": [
           "inlaid_patch"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Patch set flush into the surface after the damaged material was cut out."
       },
@@ -241,20 +276,21 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       }
     ],
     "damage_types": [
       "crack",
+      "joint_distress",
       "pothole"
     ],
     "unresolved_labels": []
