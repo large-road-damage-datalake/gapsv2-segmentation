@@ -4,7 +4,7 @@
     "id": "gapsv2-segmentation",
     "name": "GAPSv2",
     "short_name": "gapsv2-seg",
-    "description": "Segmentation packaging of GAPs v2 with pixel-level road-distress and road-surface class masks from top-down imagery.",
+    "description": "GAPs v2 is a German asphalt pavement dataset with pixel-level road-distress and road-surface class masks on top-down images.",
     "year": 2019,
     "family_name": "GAPs",
     "subset_name": "v2",
