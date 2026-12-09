@@ -138,7 +138,8 @@
         "taxonomy_source": "codebook_specialized",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Street furniture and installations, when the source does not separate their types."
       },
       {
         "canonical_name": "crack",
@@ -160,7 +161,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "joint.open",
@@ -181,7 +183,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Joint whose filler is missing or deteriorated, leaving a visible gap."
       },
       {
         "canonical_name": "patch.applied",
@@ -202,7 +205,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Patch laid on top of the existing surface, usually raised with visible edges."
       },
       {
         "canonical_name": "patch.inlaid",
@@ -223,7 +227,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Patch set flush into the surface after the damaged material was cut out."
       },
       {
         "canonical_name": "pothole",
@@ -244,7 +249,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       }
     ],
     "damage_types": [
