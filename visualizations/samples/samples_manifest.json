@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c3_crack-open_joint-street_inventory.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam11_1431264863691_007569.jpg",
+      "source": "_cam11_1431264863691_007569.jpg",
       "classes": [
         "crack",
         "open_joint",
@@ -36,7 +36,7 @@
     },
     {
       "file": "sample_02_c2_crack-street_inventory.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam11_1431264848673_007381.jpg",
+      "source": "_cam11_1431264848673_007381.jpg",
       "classes": [
         "crack",
         "street_inventory"
@@ -69,7 +69,7 @@
     },
     {
       "file": "sample_03_c2_crack-inlaid_patch.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam11_1431281595361_000220.jpg",
+      "source": "_cam11_1431281595361_000220.jpg",
       "classes": [
         "crack",
         "inlaid_patch"
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_04_c3_applied_patch-crack-pothole.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam12_1431281725240_001914.jpg",
+      "source": "_cam12_1431281725240_001914.jpg",
       "classes": [
         "applied_patch",
         "crack",
@@ -136,7 +136,7 @@
     },
     {
       "file": "sample_05_c2_applied_patch-street_inventory.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam11_1431264667149_004241.jpg",
+      "source": "_cam11_1431264667149_004241.jpg",
       "classes": [
         "applied_patch",
         "street_inventory"
@@ -169,7 +169,7 @@
     },
     {
       "file": "sample_06_c2_crack-street_inventory.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam12_1480601842166_002261.jpg",
+      "source": "_cam12_1480601842166_002261.jpg",
       "classes": [
         "crack",
         "street_inventory"
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam12_1480601700745_000387.jpg",
+      "source": "_cam12_1480601700745_000387.jpg",
       "classes": [
         "crack"
       ],
@@ -234,7 +234,7 @@
     },
     {
       "file": "sample_08_c6_applied_patch-crack-inlaid_patch.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam12_1431281588973_000163.jpg",
+      "source": "_cam12_1431281588973_000163.jpg",
       "classes": [
         "applied_patch",
         "crack",
@@ -271,7 +271,7 @@
     },
     {
       "file": "sample_09_c3_applied_patch-crack-street_inventory.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam11_1431264417468_000000.jpg",
+      "source": "_cam11_1431264417468_000000.jpg",
       "classes": [
         "applied_patch",
         "crack",
@@ -305,7 +305,7 @@
     },
     {
       "file": "sample_10_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPSv2/images\\_cam12_1431182296892_000314.jpg",
+      "source": "_cam12_1431182296892_000314.jpg",
       "classes": [
         "crack"
       ],
